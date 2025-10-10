@@ -99,6 +99,7 @@ The form was styled using a **modular CSS approach** with:
     padding: 1.5rem;
   }
 }
+
 ## 🖼️ Screenshots
 
 ### 🧾 Default Form View
