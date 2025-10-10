@@ -1,224 +1,289 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>User Registration Form</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>User Registration Form</title>
 
-  <!-- Link to external CSS file -->
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <div class="page">
-    <h1>User Registration Form</h1>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
 
-    <form id="registrationForm">
-      <!-- Personal Information -->
-      <fieldset>
-        <legend>Personal Information</legend>
-        <div class="row">
-          <div class="col">
-            <label for="first">First Name:</label>
-            <input id="first" name="first" type="text" placeholder="First name" required>
-          </div>
-          <div class="col">
-            <label for="last">Last Name:</label>
-            <input id="last" name="last" type="text" placeholder="Last name" required>
-          </div>
-        </div>
+  <body>
+    <div class="page">
+      <h1>User Registration Form</h1>
 
-        <div class="row gap">
-          <div class="col small">
-            <label for="dob">Date of Birth:</label>
-            <input id="dob" name="dob" type="date" required>
-          </div>
-          <div class="col small">
-            <label for="age">Age:</label>
-            <input id="age" name="age" type="number" min="0" class="small" required>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label>Gender:</label>
-          <label class="inline"><input type="radio" name="gender" value="male" required> Male</label>
-          <label class="inline"><input type="radio" name="gender" value="female"> Female</label>
-        </div>
-
-        <div class="form-group">
-          <label for="photo">Profile Photo:</label>
-          <input id="photo" type="file" accept="image/*">
-        </div>
-      </fieldset>
-
-      <!-- Contact & Address -->
-      <fieldset>
-        <legend>Contact & Address Information</legend>
-        <div class="two-col">
-          <div>
-            <label for="email">Email Address:</label>
-            <input id="email" type="email" placeholder="name@example.com" required>
-
-            <label for="phone">Phone Number:</label>
-            <input id="phone" type="tel" placeholder="+1234567890" required>
-
-            <label for="website">Personal Website:</label>
-            <input id="website" type="url" placeholder="https://example.com">
+      <form id="registrationForm">
+        <!-- Personal Information -->
+        <fieldset>
+          <legend>Personal Information</legend>
+          <div class="row">
+            <div class="col">
+              <label for="first">First Name:</label>
+              <input
+                id="first"
+                name="first"
+                type="text"
+                placeholder="First name"
+                required
+              />
+            </div>
+            <div class="col">
+              <label for="last">Last Name:</label>
+              <input
+                id="last"
+                name="last"
+                type="text"
+                placeholder="Last name"
+                required
+              />
+            </div>
           </div>
 
-          <div>
-            <label for="street">Street Address:</label>
-            <input id="street" type="text" placeholder="Street address">
+          <div class="row gap">
+            <div class="col small">
+              <label for="dob">Date of Birth:</label>
+              <input id="dob" name="dob" type="date" required />
+            </div>
+            <div class="col small">
+              <label for="age">Age:</label>
+              <input
+                id="age"
+                name="age"
+                type="number"
+                min="0"
+                class="small"
+                required
+              />
+            </div>
+          </div>
 
-            <label for="city">City:</label>
-            <input id="city" type="text">
+          <div class="form-group">
+            <label>Gender:</label>
+            <label class="inline"
+              ><input type="radio" name="gender" value="male" required />
+              Male</label
+            >
+            <label class="inline"
+              ><input type="radio" name="gender" value="female" /> Female</label
+            >
+          </div>
 
-            <label for="country">Country:</label>
-            <select id="country">
-              <option value="">Select Country</option>
-              <option>Kenya</option>
-              <option>United States</option>
-              <option>United Kingdom</option>
-              <option>India</option>
-              <option>Uganda</option>
-              <option>Tanzania</option>
-              <option>Ethiopia</option>
-              <option>Canada</option>
-              <option>Brazil</option>
-              <option>Nigeria</option>
-              <option>South Africa</option>
+          <div class="form-group">
+            <label for="photo">Profile Photo:</label>
+            <input id="photo" type="file" accept="image/*" />
+          </div>
+        </fieldset>
+
+        <!-- Contact & Address -->
+        <fieldset>
+          <legend>Contact & Address Information</legend>
+          <div class="two-col">
+            <div>
+              <label for="email">Email Address:</label>
+              <input
+                id="email"
+                type="email"
+                placeholder="name@example.com"
+                required
+              />
+
+              <label for="phone">Phone Number:</label>
+              <input id="phone" type="tel" placeholder="+1234567890" required />
+
+              <label for="website">Personal Website:</label>
+              <input
+                id="website"
+                type="url"
+                placeholder="https://example.com"
+              />
+            </div>
+
+            <div>
+              <label for="street">Street Address:</label>
+              <input id="street" type="text" placeholder="Street address" />
+
+              <label for="city">City:</label>
+              <input id="city" type="text" />
+
+              <label for="country">Country:</label>
+              <select id="country">
+                <option value="">Select Country</option>
+                <option>Kenya</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>India</option>
+                <option>Uganda</option>
+                <option>Tanzania</option>
+                <option>Ethiopia</option>
+                <option>Canada</option>
+                <option>Brazil</option>
+                <option>Nigeria</option>
+                <option>South Africa</option>
+              </select>
+
+              <label for="zip">ZIP/Postal Code:</label>
+              <input id="zip" type="text" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pref-time">Preferred Contact Time:</label>
+            <input id="pref-time" type="time" />
+          </div>
+        </fieldset>
+
+        <!-- Preferences -->
+        <fieldset>
+          <legend>Preferences & Interests</legend>
+          <div class="form-group">
+            <label>Favorite Color:</label>
+            <input type="color" value="#cc0000" />
+          </div>
+
+          <div class="form-group">
+            <label>Experience Level (1–10):</label>
+            <div class="range-wrap">
+              <input type="range" min="1" max="10" value="5" />
+              <span class="note">(slide to set)</span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="birth-month">Birth Month:</label>
+            <select id="birth-month">
+              <option value="">-- --</option>
+              <option>January</option>
+              <option>February</option>
+              <option>March</option>
+              <option>April</option>
+              <option>May</option>
+              <option>June</option>
+              <option>July</option>
+              <option>August</option>
+              <option>September</option>
+              <option>October</option>
+              <option>November</option>
+              <option>December</option>
             </select>
-
-            <label for="zip">ZIP/Postal Code:</label>
-            <input id="zip" type="text">
           </div>
-        </div>
 
-        <div class="form-group">
-          <label for="pref-time">Preferred Contact Time:</label>
-          <input id="pref-time" type="time">
-        </div>
-      </fieldset>
-
-      <!-- Preferences -->
-      <fieldset>
-        <legend>Preferences & Interests</legend>
-        <div class="form-group">
-          <label>Favorite Color:</label>
-          <input type="color" value="#cc0000">
-        </div>
-
-        <div class="form-group">
-          <label>Experience Level (1–10):</label>
-          <div class="range-wrap">
-            <input type="range" min="1" max="10" value="5">
-            <span class="note">(slide to set)</span>
+          <div class="form-group">
+            <label>Available Week:</label>
+            <input type="week" />
           </div>
-        </div>
 
-        <div class="form-group">
-          <label for="birth-month">Birth Month:</label>
-          <select id="birth-month">
-            <option value="">-- --</option>
-            <option>January</option>
-            <option>February</option>
-            <option>March</option>
-            <option>April</option>
-            <option>May</option>
-            <option>June</option>
-            <option>July</option>
-            <option>August</option>
-            <option>September</option>
-            <option>October</option>
-            <option>November</option>
-            <option>December</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label>Available Week:</label>
-          <input type="week">
-        </div>
-
-        <div class="form-group">
-          <label>Interests (select all that apply):</label>
-          <div class="checkbox-group">
-            <label class="inline"><input type="checkbox" name="int" value="tech"> Technology</label>
-            <label class="inline"><input type="checkbox" name="int" value="sports"> Sports</label>
-            <label class="inline"><input type="checkbox" name="int" value="music"> Music</label>
-            <label class="inline"><input type="checkbox" name="int" value="travel"> Travel</label>
-            <label class="inline"><input type="checkbox" name="int" value="reading"> Reading</label>
-            <label class="inline"><input type="checkbox" name="int" value="cooking"> Cooking</label>
+          <div class="form-group">
+            <label>Interests (select all that apply):</label>
+            <div class="checkbox-group">
+              <label class="inline"
+                ><input type="checkbox" name="int" value="tech" />
+                Technology</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="int" value="sports" />
+                Sports</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="int" value="music" /> Music</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="int" value="travel" />
+                Travel</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="int" value="reading" />
+                Reading</label
+              >
+              <label class="inline"
+                ><input type="checkbox" name="int" value="cooking" />
+                Cooking</label
+              >
+            </div>
           </div>
+
+          <div class="form-group">
+            <label for="education">Education Level:</label>
+            <select id="education">
+              <option value="">Select Education Level</option>
+              <option>High School</option>
+              <option>Bachelor's</option>
+              <option>Master's</option>
+              <option>Doctorate</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Create Password:</label>
+            <input id="password" type="password" required />
+
+            <label for="confirm">Confirm Password:</label>
+            <input id="confirm" type="password" required />
+          </div>
+        </fieldset>
+
+        <!-- Feedback -->
+        <fieldset>
+          <legend>Feedback & Additional Information</legend>
+          <label for="about">Tell us about yourself:</label>
+          <textarea
+            id="about"
+            placeholder="Write a brief description about yourself..."
+          ></textarea>
+
+          <label for="suggestions">Suggestions for improvement:</label>
+          <textarea
+            id="suggestions"
+            placeholder="Any suggestions or feedback..."
+          ></textarea>
+
+          <div class="form-group">
+            <label for="regdate">Registration Date & Time:</label>
+            <input id="regdate" type="datetime-local" />
+          </div>
+
+          <div class="form-group">
+            <label for="source">How did you hear about us?</label>
+            <select id="source">
+              <option value="">Select Source</option>
+              <option>Friend</option>
+              <option>Web Search</option>
+              <option>Advertisement</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="resume">Upload Resume (optional):</label>
+            <input id="resume" type="file" />
+          </div>
+
+          <div class="form-group">
+            <label class="inline"
+              ><input type="checkbox" /> Subscribe to our newsletter</label
+            >
+          </div>
+          <div class="form-group">
+            <label class="inline"
+              ><input type="checkbox" required /> I agree to the Terms and
+              Conditions</label
+            >
+          </div>
+          <div class="form-group">
+            <label class="inline"
+              ><input type="checkbox" required /> I agree to the Privacy
+              Policy</label
+            >
+          </div>
+        </fieldset>
+
+        <!-- Buttons -->
+        <div class="btn-row">
+          <button type="submit">Register</button>
+          <button type="reset">Clear Form</button>
         </div>
-
-        <div class="form-group">
-          <label for="education">Education Level:</label>
-          <select id="education">
-            <option value="">Select Education Level</option>
-            <option>High School</option>
-            <option>Bachelor's</option>
-            <option>Master's</option>
-            <option>Doctorate</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="password">Create Password:</label>
-          <input id="password" type="password" required>
-
-          <label for="confirm">Confirm Password:</label>
-          <input id="confirm" type="password" required>
-        </div>
-      </fieldset>
-
-      <!-- Feedback -->
-      <fieldset>
-        <legend>Feedback & Additional Information</legend>
-        <label for="about">Tell us about yourself:</label>
-        <textarea id="about" placeholder="Write a brief description about yourself..."></textarea>
-
-        <label for="suggestions">Suggestions for improvement:</label>
-        <textarea id="suggestions" placeholder="Any suggestions or feedback..."></textarea>
-
-        <div class="form-group">
-          <label for="regdate">Registration Date & Time:</label>
-          <input id="regdate" type="datetime-local">
-        </div>
-
-        <div class="form-group">
-          <label for="source">How did you hear about us?</label>
-          <select id="source">
-            <option value="">Select Source</option>
-            <option>Friend</option>
-            <option>Web Search</option>
-            <option>Advertisement</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="resume">Upload Resume (optional):</label>
-          <input id="resume" type="file">
-        </div>
-
-        <div class="form-group">
-          <label class="inline"><input type="checkbox"> Subscribe to our newsletter</label>
-        </div>
-        <div class="form-group">
-          <label class="inline"><input type="checkbox" required> I agree to the Terms and Conditions</label>
-        </div>
-        <div class="form-group">
-          <label class="inline"><input type="checkbox" required> I agree to the Privacy Policy</label>
-        </div>
-      </fieldset>
-
-      <!-- Buttons -->
-      <div class="btn-row">
-        <button type="submit">Register</button>
-        <button type="reset">Clear Form</button>
-      </div>
-    </form>
-    <div id="success-message" class="hidden">✅ Registration Successful!</div>
-  </div>
-</body>
+      </form>
+      <div id="success-message" class="hidden">✅ Registration Successful!</div>
+    </div>
+  </body>
 </html>
