@@ -100,6 +100,7 @@ The form was styled using a **modular CSS approach** with:
   }
 }
 
+
 ## 🖼️ Screenshots
 
 ### 🧾 Default Form View
